@@ -6,8 +6,8 @@ This document explains how the account deletion process works in the Campus Assi
 
 To delete your account, users need to:
 
-1. Navigate to the Account Settings
-2. Select "Delete Account" option
+1. Navigate to the Profile Settings
+2. Select "Account Deletion" option
 3. Enter their password to confirm identity
 4. Optionally provide a reason for leaving (helps improve service)
 5. Confirm the deletion request
